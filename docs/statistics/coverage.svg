@@ -77,8 +77,8 @@ z
    </g>
    <g id="patch_6">
     <path d="M 205.056 332.10252
-L 338.668565 332.10252
-L 338.668565 346.02948
+L 339.087414 332.10252
+L 339.087414 346.02948
 L 205.056 346.02948
 z
 " clip-path="url(#p3e7061be5c)" style="fill: #15805e"/>
@@ -93,8 +93,8 @@ z
    </g>
    <g id="patch_8">
     <path d="M 205.056 380.12652
-L 241.216558 380.12652
-L 241.216558 394.05348
+L 241.356175 380.12652
+L 241.356175 394.05348
 L 205.056 394.05348
 z
 " clip-path="url(#p3e7061be5c)" style="fill: #c5d8d0"/>
@@ -918,7 +918,7 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- 957   19.5% -->
+    <!-- 960   19.5% -->
     <g style="fill: #182c27" transform="translate(463.061469 342.124516) scale(0.11 -0.11)">
      <defs>
       <path id="NanumGothic-39" d="M 2995 2925
@@ -949,6 +949,56 @@ Q 1229 4525 1958 4525
 Q 3494 4525 3494 2259
 Q 3494 -346 1338 -346
 Q 1043 -346 653 -256
+z
+" transform="scale(0.015625)"/>
+      <path id="NanumGothic-36" d="M 3078 1203
+Q 3078 1722 2810 2022
+Q 2541 2330 2042 2330
+Q 1786 2330 1581 2250
+Q 1376 2170 1232 2029
+Q 1088 1888 1008 1689
+Q 928 1491 928 1254
+Q 928 768 1197 435
+Q 1491 45 1984 45
+Q 2490 45 2797 384
+Q 3078 704 3078 1203
+z
+M 3245 4013
+Q 3098 4064 2909 4096
+Q 2720 4128 2534 4128
+Q 1664 4128 1248 3501
+Q 896 2976 883 2061
+Q 1024 2317 1293 2496
+Q 1626 2733 2042 2733
+Q 2624 2733 3021 2426
+Q 3526 2035 3526 1235
+Q 3526 557 3110 109
+Q 2688 -346 1971 -346
+Q 435 -346 435 1920
+Q 435 3104 909 3770
+Q 1466 4525 2586 4525
+Q 2752 4525 2934 4499
+Q 3117 4474 3270 4429
+Q 3366 4410 3354 4314
+L 3341 4077
+Q 3341 4032 3309 4016
+Q 3277 4000 3245 4013
+z
+" transform="scale(0.015625)"/>
+      <path id="NanumGothic-30" d="M 3066 2093
+Q 3066 4102 1965 4102
+Q 864 4102 864 2093
+Q 864 77 1965 77
+Q 3066 77 3066 2093
+z
+M 3526 2093
+Q 3526 -326 1965 -326
+Q 390 -326 390 2093
+Q 390 3098 698 3725
+Q 1088 4512 1965 4512
+Q 2829 4512 3226 3725
+Q 3373 3411 3449 3008
+Q 3526 2605 3526 2093
 z
 " transform="scale(0.015625)"/>
       <path id="NanumGothic-35" d="M 736 -205
@@ -985,8 +1035,8 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#NanumGothic-39"/>
-     <use xlink:href="#NanumGothic-35" x="60.599991"/>
-     <use xlink:href="#NanumGothic-37" x="121.199982"/>
+     <use xlink:href="#NanumGothic-36" x="60.599991"/>
+     <use xlink:href="#NanumGothic-30" x="121.199982"/>
      <use xlink:href="#NanumGothic-20" x="181.799973"/>
      <use xlink:href="#NanumGothic-20" x="209.799957"/>
      <use xlink:href="#NanumGothic-20" x="237.799942"/>
@@ -1164,40 +1214,6 @@ z
     <!-- 266   5.4% -->
     <g style="fill: #182c27" transform="translate(469.726781 366.136516) scale(0.11 -0.11)">
      <defs>
-      <path id="NanumGothic-36" d="M 3078 1203
-Q 3078 1722 2810 2022
-Q 2541 2330 2042 2330
-Q 1786 2330 1581 2250
-Q 1376 2170 1232 2029
-Q 1088 1888 1008 1689
-Q 928 1491 928 1254
-Q 928 768 1197 435
-Q 1491 45 1984 45
-Q 2490 45 2797 384
-Q 3078 704 3078 1203
-z
-M 3245 4013
-Q 3098 4064 2909 4096
-Q 2720 4128 2534 4128
-Q 1664 4128 1248 3501
-Q 896 2976 883 2061
-Q 1024 2317 1293 2496
-Q 1626 2733 2042 2733
-Q 2624 2733 3021 2426
-Q 3526 2035 3526 1235
-Q 3526 557 3110 109
-Q 2688 -346 1971 -346
-Q 435 -346 435 1920
-Q 435 3104 909 3770
-Q 1466 4525 2586 4525
-Q 2752 4525 2934 4499
-Q 3117 4474 3270 4429
-Q 3366 4410 3354 4314
-L 3341 4077
-Q 3341 4032 3309 4016
-Q 3277 4000 3245 4013
-z
-" transform="scale(0.015625)"/>
       <path id="NanumGothic-34" d="M 2509 1216
 L 2509 4070
 Q 2035 3354 1568 2643
@@ -1326,11 +1342,11 @@ z
     </g>
    </g>
    <g id="text_8">
-    <!-- 259   5.3% -->
+    <!-- 260   5.3% -->
     <g style="fill: #182c27" transform="translate(469.726781 390.148516) scale(0.11 -0.11)">
      <use xlink:href="#NanumGothic-32"/>
-     <use xlink:href="#NanumGothic-35" x="60.599991"/>
-     <use xlink:href="#NanumGothic-39" x="121.199982"/>
+     <use xlink:href="#NanumGothic-36" x="60.599991"/>
+     <use xlink:href="#NanumGothic-30" x="121.199982"/>
      <use xlink:href="#NanumGothic-20" x="181.799973"/>
      <use xlink:href="#NanumGothic-20" x="209.799957"/>
      <use xlink:href="#NanumGothic-20" x="237.799942"/>
@@ -2338,24 +2354,6 @@ z
    <g id="text_18">
     <!-- 196   4.0% -->
     <g style="fill: #182c27" transform="translate(469.726781 510.208516) scale(0.11 -0.11)">
-     <defs>
-      <path id="NanumGothic-30" d="M 3066 2093
-Q 3066 4102 1965 4102
-Q 864 4102 864 2093
-Q 864 77 1965 77
-Q 3066 77 3066 2093
-z
-M 3526 2093
-Q 3526 -326 1965 -326
-Q 390 -326 390 2093
-Q 390 3098 698 3725
-Q 1088 4512 1965 4512
-Q 2829 4512 3226 3725
-Q 3373 3411 3449 3008
-Q 3526 2605 3526 2093
-z
-" transform="scale(0.015625)"/>
-     </defs>
      <use xlink:href="#NanumGothic-31"/>
      <use xlink:href="#NanumGothic-39" x="60.599991"/>
      <use xlink:href="#NanumGothic-36" x="121.199982"/>
@@ -3603,7 +3601,7 @@ z
     </g>
    </g>
    <g id="text_40">
-    <!-- 135   2.8% -->
+    <!-- 135   2.7% -->
     <g style="fill: #182c27" transform="translate(1032.884766 345.433445) scale(0.095 -0.095)">
      <use xlink:href="#NanumGothic-31"/>
      <use xlink:href="#NanumGothic-33" x="60.599991"/>
@@ -3613,7 +3611,7 @@ z
      <use xlink:href="#NanumGothic-20" x="237.799942"/>
      <use xlink:href="#NanumGothic-32" x="265.799927"/>
      <use xlink:href="#NanumGothic-2e" x="326.399918"/>
-     <use xlink:href="#NanumGothic-38" x="356.699905"/>
+     <use xlink:href="#NanumGothic-37" x="356.699905"/>
      <use xlink:href="#NanumGothic-25" x="417.299896"/>
     </g>
    </g>
@@ -4295,16 +4293,16 @@ z
    </g>
    <g id="patch_36">
     <path d="M 846.72 626.057424
-L 936.97641 626.057424
-L 936.97641 633.827376
+L 938.343932 626.057424
+L 938.343932 633.827376
 L 846.72 633.827376
 z
 " clip-path="url(#p30734e9e1f)" style="fill: #c5d8d0"/>
    </g>
    <g id="patch_37">
     <path d="M 846.72 641.292624
-L 934.241368 641.292624
-L 934.241368 649.062576
+L 936.97641 641.292624
+L 936.97641 649.062576
 L 846.72 649.062576
 z
 " clip-path="url(#p30734e9e1f)" style="fill: #c5d8d0"/>
@@ -4817,33 +4815,8 @@ z
     </g>
    </g>
    <g id="text_63">
-    <!-- 서울 강남구 -->
-    <g style="fill: #182c27" transform="translate(786.084 632.556041) scale(0.094 -0.094)">
-     <use xlink:href="#NanumGothic-c11c"/>
-     <use xlink:href="#NanumGothic-c6b8" x="93.999985"/>
-     <use xlink:href="#NanumGothic-20" x="187.999969"/>
-     <use xlink:href="#NanumGothic-ac15" x="215.999954"/>
-     <use xlink:href="#NanumGothic-b0a8" x="309.999939"/>
-     <use xlink:href="#NanumGothic-ad6c" x="403.999924"/>
-    </g>
-   </g>
-   <g id="text_64">
-    <!-- 66   1.3% -->
-    <g style="fill: #182c27" transform="translate(1038.641172 632.583845) scale(0.095 -0.095)">
-     <use xlink:href="#NanumGothic-36"/>
-     <use xlink:href="#NanumGothic-36" x="60.599991"/>
-     <use xlink:href="#NanumGothic-20" x="121.199982"/>
-     <use xlink:href="#NanumGothic-20" x="149.199966"/>
-     <use xlink:href="#NanumGothic-20" x="177.199951"/>
-     <use xlink:href="#NanumGothic-31" x="205.199936"/>
-     <use xlink:href="#NanumGothic-2e" x="265.799927"/>
-     <use xlink:href="#NanumGothic-33" x="296.099915"/>
-     <use xlink:href="#NanumGothic-25" x="356.699905"/>
-    </g>
-   </g>
-   <g id="text_65">
     <!-- 서울 서초구 -->
-    <g style="fill: #182c27" transform="translate(786.084 647.791241) scale(0.094 -0.094)">
+    <g style="fill: #182c27" transform="translate(786.084 632.556041) scale(0.094 -0.094)">
      <defs>
       <path id="NanumGothic-cd08" d="M 4512 3315
 Q 4346 3130 4080 2941
@@ -4919,11 +4892,36 @@ z
      <use xlink:href="#NanumGothic-ad6c" x="403.999924"/>
     </g>
    </g>
+   <g id="text_64">
+    <!-- 67   1.4% -->
+    <g style="fill: #182c27" transform="translate(1038.641172 632.583845) scale(0.095 -0.095)">
+     <use xlink:href="#NanumGothic-36"/>
+     <use xlink:href="#NanumGothic-37" x="60.599991"/>
+     <use xlink:href="#NanumGothic-20" x="121.199982"/>
+     <use xlink:href="#NanumGothic-20" x="149.199966"/>
+     <use xlink:href="#NanumGothic-20" x="177.199951"/>
+     <use xlink:href="#NanumGothic-31" x="205.199936"/>
+     <use xlink:href="#NanumGothic-2e" x="265.799927"/>
+     <use xlink:href="#NanumGothic-34" x="296.099915"/>
+     <use xlink:href="#NanumGothic-25" x="356.699905"/>
+    </g>
+   </g>
+   <g id="text_65">
+    <!-- 서울 강남구 -->
+    <g style="fill: #182c27" transform="translate(786.084 647.791241) scale(0.094 -0.094)">
+     <use xlink:href="#NanumGothic-c11c"/>
+     <use xlink:href="#NanumGothic-c6b8" x="93.999985"/>
+     <use xlink:href="#NanumGothic-20" x="187.999969"/>
+     <use xlink:href="#NanumGothic-ac15" x="215.999954"/>
+     <use xlink:href="#NanumGothic-b0a8" x="309.999939"/>
+     <use xlink:href="#NanumGothic-ad6c" x="403.999924"/>
+    </g>
+   </g>
    <g id="text_66">
-    <!-- 64   1.3% -->
+    <!-- 66   1.3% -->
     <g style="fill: #182c27" transform="translate(1038.641172 647.819045) scale(0.095 -0.095)">
      <use xlink:href="#NanumGothic-36"/>
-     <use xlink:href="#NanumGothic-34" x="60.599991"/>
+     <use xlink:href="#NanumGothic-36" x="60.599991"/>
      <use xlink:href="#NanumGothic-20" x="121.199982"/>
      <use xlink:href="#NanumGothic-20" x="149.199966"/>
      <use xlink:href="#NanumGothic-20" x="177.199951"/>
@@ -6485,7 +6483,7 @@ z
    </g>
   </g>
   <g id="text_77">
-   <!-- 2026-12-14 KST -->
+   <!-- 2026-12-21 KST -->
    <g style="fill: #64766f" transform="translate(1016.731875 46.368) scale(0.11 -0.11)">
     <use xlink:href="#NanumGothic-32"/>
     <use xlink:href="#NanumGothic-30" x="60.599991"/>
@@ -6495,8 +6493,8 @@ z
     <use xlink:href="#NanumGothic-31" x="278.699951"/>
     <use xlink:href="#NanumGothic-32" x="339.299942"/>
     <use xlink:href="#NanumGothic-2d" x="399.899933"/>
-    <use xlink:href="#NanumGothic-31" x="436.199921"/>
-    <use xlink:href="#NanumGothic-34" x="496.799911"/>
+    <use xlink:href="#NanumGothic-32" x="436.199921"/>
+    <use xlink:href="#NanumGothic-31" x="496.799911"/>
     <use xlink:href="#NanumGothic-20" x="557.399902"/>
     <use xlink:href="#NanumGothic-4b" x="585.399887"/>
     <use xlink:href="#NanumGothic-53" x="649.499878"/>
@@ -7081,13 +7079,13 @@ z
    </g>
   </g>
   <g id="text_79">
-   <!-- 4,907 -->
+   <!-- 4,911 -->
    <g style="fill: #182c27" transform="translate(51.84 158.976) scale(0.34 -0.34)">
     <use xlink:href="#NanumGothic-34"/>
     <use xlink:href="#NanumGothic-2c" x="60.599991"/>
     <use xlink:href="#NanumGothic-39" x="90.899979"/>
-    <use xlink:href="#NanumGothic-30" x="151.499969"/>
-    <use xlink:href="#NanumGothic-37" x="212.09996"/>
+    <use xlink:href="#NanumGothic-31" x="151.499969"/>
+    <use xlink:href="#NanumGothic-31" x="212.09996"/>
    </g>
   </g>
   <g id="text_80">
